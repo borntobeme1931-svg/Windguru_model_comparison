@@ -1399067,3 +1399067,86 @@ WSA-Ipsach
 2026-12-11 16:35:12,434  INFO        WSA parsed: wind=6.2 kn  gust=11.3 kn  dir=W (270.0°)
 2026-12-11 16:35:12,436  INFO        Appended measurement → weather_data/measurements/2026-12.jsonl
 2026-12-11 16:35:12,437  INFO        Snapshot updated → weather_data/snapshots/2026-12-11T16_wsa.csv
+2026-12-11 16:51:14,584  INFO      Fetching WSA-Ipsach measurement …
+2026-12-11 16:51:15,148  INFO        WSA via scrape.do proxy (1033 chars)
+2026-12-11 16:51:15,148  INFO        WSA page (1033 chars):
+WSA-Ipsach 
+ 
+ .bd-placeholder-img {
+ font-size: 1.125rem;
+ text-anchor: middle;
+ -webkit-user-select: none;
+ -moz-user-select: none;
+ user-select: none;
+ }
+ @media (min-width: 768px) {
+ .bd-placeholder-img-lg {
+ font-size: 3.5rem;
+ }
+ }
+ .themed-grid-col {
+ padding-top: .75rem;
+ padding-bottom: .75rem;
+ background-color: rgba(86, 61, 124, .15);
+ border: 1px solid rgba(86, 61, 124, .2);
+ }
+
+ .themed-container {
+ padding: .75rem;
+ margin-bottom: 1.5rem;
+ background-color: rgba(0, 123, 255, .15);
+ border: 1px solid rgba(0, 123, 255, .2);
+ height:500px;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WSA-Ipsach 
+ 11.12.2026 (CET) 17:47 :: 440müM 
+ 
+
+ 
+ 
+ 
+ Wind-10min-Ø: 11.5km/h (6.2kn, 2Bf) SSW 
+ Wind-10min-Max: 37.8km/h (20.4kn, 2Bf) WSW 
+ Gust-Factor (GF): 8.8 / Richtungstreue: 81% 
+ 
+ 
+ 
+ 
+ 
+ 
+ Wassertemperatur: 7.7°C 
+   
+   
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ © 2026 meteoBase.ch - Version v73 light 
+ 
+ 
+ 
+ 
+ 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-D57QE69NND');
+2026-12-11 16:51:15,149  INFO        WSA parsed: wind=6.2 kn  gust=20.4 kn  dir=SSW (202.5°)
+2026-12-11 16:51:15,154  INFO        Appended measurement → weather_data/measurements/2026-12.jsonl
+2026-12-11 16:51:15,154  INFO        Snapshot updated → weather_data/snapshots/2026-12-11T16_wsa.csv
