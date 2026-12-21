@@ -1472365,3 +1472365,87 @@ WSA-Ipsach
 2026-12-21 00:06:20,162  INFO        WSA parsed: wind=15.3 kn  gust=18.7 kn  dir=WSW (247.5°)
 2026-12-21 00:06:20,168  INFO        Appended measurement → weather_data/measurements/2026-12.jsonl
 2026-12-21 00:06:20,168  INFO        Snapshot updated → weather_data/snapshots/2026-12-21T00_wsa.csv
+2026-12-21 00:19:11,482  INFO      Fetching WSA-Ipsach measurement …
+2026-12-21 00:19:11,814  WARNING     WSA scrape.do failed: 401 Client Error: Unauthorized for url: http://api.scrape.do/?token=898719b399744968b10e7ad79dd5c5427a9dc71d17f&url=https://wsa-ipsach.meteobase.ch/&render=false
+2026-12-21 00:19:12,522  INFO        WSA via curl_cffi (1033 chars)
+2026-12-21 00:19:12,522  INFO        WSA page (1033 chars):
+WSA-Ipsach 
+ 
+ .bd-placeholder-img {
+ font-size: 1.125rem;
+ text-anchor: middle;
+ -webkit-user-select: none;
+ -moz-user-select: none;
+ user-select: none;
+ }
+ @media (min-width: 768px) {
+ .bd-placeholder-img-lg {
+ font-size: 3.5rem;
+ }
+ }
+ .themed-grid-col {
+ padding-top: .75rem;
+ padding-bottom: .75rem;
+ background-color: rgba(86, 61, 124, .15);
+ border: 1px solid rgba(86, 61, 124, .2);
+ }
+
+ .themed-container {
+ padding: .75rem;
+ margin-bottom: 1.5rem;
+ background-color: rgba(0, 123, 255, .15);
+ border: 1px solid rgba(0, 123, 255, .2);
+ height:500px;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WSA-Ipsach 
+ 21.12.2026 (CET) 01:08 :: 440müM 
+ 
+
+ 
+ 
+ 
+ Wind-10min-Ø: 29.9km/h (16.1kn, 5Bf) SW 
+ Wind-10min-Max: 36.4km/h (19.7kn, 5Bf) WSW 
+ Gust-Factor (GF): 1.6 / Richtungstreue: 97% 
+ 
+ 
+ 
+ 
+ 
+ 
+ Wassertemperatur: 7.3°C 
+   
+   
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ © 2026 meteoBase.ch - Version v73 light 
+ 
+ 
+ 
+ 
+ 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-D57QE69NND');
+2026-12-21 00:19:12,523  INFO        WSA parsed: wind=16.1 kn  gust=19.7 kn  dir=SW (225.0°)
+2026-12-21 00:19:12,526  INFO        Appended measurement → weather_data/measurements/2026-12.jsonl
+2026-12-21 00:19:12,526  INFO        Snapshot updated → weather_data/snapshots/2026-12-21T00_wsa.csv
