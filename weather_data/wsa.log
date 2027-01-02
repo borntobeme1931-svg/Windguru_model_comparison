@@ -1557709,3 +1557709,87 @@ WSA-Ipsach
 2027-01-02 02:05:03,415  INFO        WSA parsed: wind=16.3 kn  gust=26.0 kn  dir=WSW (247.5°)
 2027-01-02 02:05:03,415  INFO        Appended measurement → weather_data/measurements/2027-01.jsonl
 2027-01-02 02:05:03,416  INFO        Snapshot updated → weather_data/snapshots/2027-01-02T02_wsa.csv
+2027-01-02 02:22:41,500  INFO      Fetching WSA-Ipsach measurement …
+2027-01-02 02:22:41,860  WARNING     WSA scrape.do failed: 401 Client Error: Unauthorized for url: http://api.scrape.do/?token=898719b399744968b10e7ad79dd5c5427a9dc71d17f&url=https://wsa-ipsach.meteobase.ch/&render=false
+2027-01-02 02:22:56,451  INFO        WSA via curl_cffi (1034 chars)
+2027-01-02 02:22:56,451  INFO        WSA page (1034 chars):
+WSA-Ipsach 
+ 
+ .bd-placeholder-img {
+ font-size: 1.125rem;
+ text-anchor: middle;
+ -webkit-user-select: none;
+ -moz-user-select: none;
+ user-select: none;
+ }
+ @media (min-width: 768px) {
+ .bd-placeholder-img-lg {
+ font-size: 3.5rem;
+ }
+ }
+ .themed-grid-col {
+ padding-top: .75rem;
+ padding-bottom: .75rem;
+ background-color: rgba(86, 61, 124, .15);
+ border: 1px solid rgba(86, 61, 124, .2);
+ }
+
+ .themed-container {
+ padding: .75rem;
+ margin-bottom: 1.5rem;
+ background-color: rgba(0, 123, 255, .15);
+ border: 1px solid rgba(0, 123, 255, .2);
+ height:500px;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WSA-Ipsach 
+ 02.01.2027 (CET) 03:08 :: 440müM 
+ 
+
+ 
+ 
+ 
+ Wind-10min-Ø: 29.2km/h (15.8kn, 5Bf) WSW 
+ Wind-10min-Max: 46.1km/h (24.9kn, 5Bf) WSW 
+ Gust-Factor (GF): 2.3 / Richtungstreue: 94% 
+ 
+ 
+ 
+ 
+ 
+ 
+ Wassertemperatur: 6.1°C 
+   
+   
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ © 2027 meteoBase.ch - Version v73 light 
+ 
+ 
+ 
+ 
+ 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-D57QE69NND');
+2027-01-02 02:22:56,452  INFO        WSA parsed: wind=15.8 kn  gust=24.9 kn  dir=WSW (247.5°)
+2027-01-02 02:22:56,452  INFO        Appended measurement → weather_data/measurements/2027-01.jsonl
+2027-01-02 02:22:56,453  INFO        Snapshot updated → weather_data/snapshots/2027-01-02T02_wsa.csv
